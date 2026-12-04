@@ -10,8 +10,13 @@
   <a href="https://github.com/boyuh/Awesome-Jev"><img src="https://visitor-badge.laobi.icu/badge?page_id=boyuh.Awesome-Jev" alt="Visitors" /></a>
 </p>
 
-> [!NOTE]
-> 🔥**我们的综述论文已发布，欢迎阅读。**
+> [!TIP]
+>
+> [2026-12-04] 🔥🔥🔥 **Awesome Jev 中已有 36 篇论文获得作者认证！** 感谢各位作者共建 Jev 社区！我们已为这些论文加上了 ![Author Verified](assets/awesome-jev/author-verified.svg) 指示。
+>
+> [2026-11-19] 🔥**我们的综述论文已上线，欢迎阅读！**
+>
+> [2026-11-04] 🔥 **Awesome Jev 正式上线！** 我们整理了 Jev 式决策模型的相关论文、模型和工具。觉得有用的话，欢迎在 GitHub 上点个 Star！
 
 ------
 
@@ -64,15 +69,15 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
   - [候选评分](#候选评分-14)
   - [原生决策建模](#原生决策建模-7)
 - [🖥️训练与推理](#️训练与推理)
-  - [训练](#训练-15)
-  - [推理](#推理-7)
+  - [训练](#训练-16)
+  - [推理](#推理-9)
 - [📏评测与可靠性](#评测与可靠性)
-  - [基准与通用能力](#基准与通用能力-7)
+  - [基准与通用能力](#基准与通用能力-10)
   - [决策一致性](#决策一致性-2)
   - [校准与概率可靠性](#校准与概率可靠性-3)
 - [🌐应用领域](#应用领域)
-  - [通用决策模型](#通用决策模型-13)
-  - [检索与数据服务](#检索与数据服务-26)
+  - [通用决策模型](#通用决策模型-10)
+  - [检索与数据服务](#检索与数据服务-25)
   - [推荐与个性化](#推荐与个性化-5)
   - [Agent 与工具决策](#agent-与工具决策-25)
   - [多模态感知与具身决策](#多模态感知与具身决策-17)
@@ -125,9 +130,9 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
 | **[Improving JEV Entailment Reranking with Span Readouts and Selective Adaptation](https://arxiv.org/abs/2610.35654)** | arXiv | 2026-10-26 | 利用跨度读出与选择性适配进行蕴含重排。 | [GitHub](https://github.com/Mei-TN/Jev-reranking) ![Star](https://img.shields.io/github/stars/Mei-TN/Jev-reranking.svg?style=social&label=Star) |
-| **[RubriX: A Fast, Fine-Tunable Non-Autoregressive Rubric Judge](https://arxiv.org/abs/2610.34875)** | arXiv | 2026-10-26 | 复用量表等级嵌入的非自回归评分模型。 | — |
-| **[Decision-Native Recommendation with Large Language Models](https://arxiv.org/abs/2610.34124)** | arXiv | 2026-10-25 | 用共享评分头独立评估历史与候选表示。 | — |
-| **[MJev-Spatial: System One Spatial Intelligence via Native Attention Matching](https://arxiv.org/abs/2610.22276)** | arXiv | 2026-10-15 | 复用预训练模型的查询与键投影，对层次化空间候选进行匹配。 | [GitHub](https://github.com/Fr0zenCrane/MJev-Spatial) ![Star](https://img.shields.io/github/stars/Fr0zenCrane/MJev-Spatial.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[RubriX: A Fast, Fine-Tunable Non-Autoregressive Rubric Judge](https://arxiv.org/abs/2610.34875)** | arXiv | 2026-10-26 | 复用量表等级嵌入的非自回归评分模型。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Decision-Native Recommendation with Large Language Models](https://arxiv.org/abs/2610.34124)** | arXiv | 2026-10-25 | 该文提出面向大语言模型序列推荐的原生决策方法，根据用户的交互历史，直接从候选集中预测用户下一次将与哪个物品交互。该方法称为 Direct Item Choice Estimation（DICE），无需生成文本即可推荐得分最高的物品，并给出经过校准的置信度，帮助判断推荐结果是否可靠。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[MJev-Spatial: System One Spatial Intelligence via Native Attention Matching](https://arxiv.org/abs/2610.22276)** | arXiv | 2026-10-15 | 复用预训练模型的查询与键投影，对层次化空间候选进行匹配。 | [GitHub](https://github.com/Fr0zenCrane/MJev-Spatial) ![Star](https://img.shields.io/github/stars/Fr0zenCrane/MJev-Spatial.svg?style=social&label=Star) |
 | **[Jeva: System One Models from First Principles](https://arxiv.org/abs/2610.18773)** | arXiv | 2026-10-13 | 在类型化决策架构中分离语义编码、决策模块与候选覆盖检测。 | [GitHub](https://github.com/LiQiiiii/Jeva) ![Star](https://img.shields.io/github/stars/LiQiiiii/Jeva.svg?style=social&label=Star) |
 | **[FunDM: Cheap & Label-Free Decision Models from Frozen Language Models](https://arxiv.org/abs/2610.17175)** | arXiv | 2026-10-12 | 从冻结语言模型的中间层蒸馏轻量候选评分投影。 | [GitHub](https://github.com/Ujjawal-K-Panchal/FunDM) ![Star](https://img.shields.io/github/stars/Ujjawal-K-Panchal/FunDM.svg?style=social&label=Star) |
 | **[MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface](https://arxiv.org/abs/2610.11316)** | arXiv | 2026-10-08 | 利用多模态双编码器的状态与候选相似度进行候选评分。 | [GitHub](https://github.com/meta/meta-encoder-eval) ![Star](https://img.shields.io/github/stars/meta/meta-encoder-eval.svg?style=social&label=Star) |
@@ -143,7 +148,7 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
-| **[From Laya to Vega: Open Non-Autoregressive Decision Models with Calibrated Probabilities](https://www.preprints.org/manuscript/202611.0781)** | Preprints.org | 2026-11-09 | 介绍采用编码器与专用决策头的 Laya，以及基于冻结语言模型表征进行评分的 Vega。 | [GitHub](https://github.com/NandhaKishorM/laya) ![Star](https://img.shields.io/github/stars/NandhaKishorM/laya.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[From Laya to Vega: Open Non-Autoregressive Decision Models with Calibrated Probabilities](https://www.preprints.org/manuscript/202611.0781)** | Preprints.org | 2026-11-09 | 介绍采用编码器与专用决策头的 Laya，以及基于冻结语言模型表征进行评分的 Vega。 | [GitHub](https://github.com/NandhaKishorM/laya) ![Star](https://img.shields.io/github/stars/NandhaKishorM/laya.svg?style=social&label=Star) |
 | **[Narrow Decision Models: A System-1 Architecture for Calibrated, Typed Decisions](https://arxiv.org/abs/2610.25553)** | arXiv | 2026-10-18 | 组合集合条件评分与独立候选适用性判断。 | — |
 | **[Verdict: Encode Once, Decide Many](https://arxiv.org/abs/2610.20778)** | arXiv | 2026-10-14 | 结合共享状态编码、结构化注意力与专用评分头进行候选判断。 | — |
 | **[Chinese-Jev: Bringing System One Model to Chinese-Language Tasks](https://arxiv.org/abs/2609.36965)** | arXiv | 2026-09-29 | 面向中文任务的类型化决策、领域模型与候选标记头。 | [GitHub](https://github.com/gulucaptain/Chinese-Jev) ![Star](https://img.shields.io/github/stars/gulucaptain/Chinese-Jev.svg?style=social&label=Star) |
@@ -155,11 +160,12 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 
 ### 🖥️训练与推理
 
-#### 训练 (15)
+#### 训练 (16)
 
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
-| **[Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models](https://arxiv.org/abs/2611.15592)** | arXiv | 2026-11-11 | 在相同骨干模型和训练方案下比较结构化决策的评分头。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Train After You Measure: a Pre-Registered Learning Curve for Fine-Tuning Typed Decision Models on One User's Labels](https://arxiv.org/abs/2611.21393)** | arXiv | 2026-11-16 | 这项研究延续了《Measure Before You Train》的工作，使用与前作相同的标签微调类型化决策模型，并采用预先注册的学习曲线。 | [GitHub](https://github.com/federicolucca/foyer-measure) ![Star](https://img.shields.io/github/stars/federicolucca/foyer-measure.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models](https://arxiv.org/abs/2611.15592)** | arXiv | 2026-11-11 | 在相同骨干模型和训练方案下比较结构化决策的评分头。 | — |
 | **[Predict the Reward, Not the World: World Reward Models for ML Agents](https://arxiv.org/abs/2610.38439)** | arXiv | 2026-10-28 | 依据已执行程序对训练类型化奖励选择器。 | — |
 | **[Decision Model Factory: Building Specialized Sovereign Decision Models](https://arxiv.org/abs/2610.34956)** | arXiv | 2026-10-26 | 从明确任务需求构建专用、可自主部署的决策模型。 | — |
 | **[Jev-DLC: Decision-Level Continual Learning from Typed Feedback](https://arxiv.org/abs/2610.31521)** | arXiv | 2026-10-22 | 在冻结评分器之上用类型化纠正更新有界偏好状态。 | — |
@@ -168,40 +174,45 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 | **[Large Decision Models: Repurposing Large Language Models as Single-Pass Decision Makers](https://arxiv.org/abs/2610.15501)** | arXiv | 2026-10-11 | 从推理模型的答案分布训练单次前向决策模型。 | [GitHub](https://github.com/JianhuiWei7/LDM) ![Star](https://img.shields.io/github/stars/JianhuiWei7/LDM.svg?style=social&label=Star) |
 | **[SanSi: A Looped Typed Decision Model for System 1.5 Thinking](https://arxiv.org/abs/2610.07730)** | arXiv | 2026-10-06 | 结合循环决策计算、选项词元读出与逐轮概率修正。 | — |
 | **[From Probabilities to Decisions: Search and Multi-Teacher Distillation with Jev](https://arxiv.org/abs/2610.09188)** | arXiv | 2026-10-06 | 通过搜索与多教师蒸馏将 Jev 判断移出在线循环。 | — |
-| **[From Retrieval to Typed Decisions: Calibrated System One Models from Biomedical Sentence Encoders](https://arxiv.org/abs/2610.02486)** | arXiv | 2026-10-01 | 将生物医学句向量模型适配为类型化概率决策模型。 | [GitHub](https://github.com/pritamdeka/sbert2s1) ![Star](https://img.shields.io/github/stars/pritamdeka/sbert2s1.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[From Retrieval to Typed Decisions: Calibrated System One Models from Biomedical Sentence Encoders](https://arxiv.org/abs/2610.02486)** | arXiv | 2026-10-01 | 该研究改造了生物医学句子编码器，使其只需一次前向计算，即可为结构化问题的每个可选答案给出校准后的概率。对三种模型架构的比较表明，检索训练的收益取决于模型架构。采用标准交叉熵训练的模型优于采用所测试的 Jev 式策略梯度方案训练的模型，且经过温度缩放后，未观察到这一优势伴随明显的校准代价。 | [GitHub](https://github.com/pritamdeka/sbert2s1) ![Star](https://img.shields.io/github/stars/pritamdeka/sbert2s1.svg?style=social&label=Star) |
 | **[Beyond Outcome Rewards: Post-Rationale Distribution Optimization for Selective Prediction in Reasoning Models](https://arxiv.org/abs/2609.38850)** | arXiv | 2026-09-30 | 用适当评分规则优化采样推理过程之后的答案分布。 | [GitHub](https://github.com/ZimmyGao/openjev-rlcd) ![Star](https://img.shields.io/github/stars/ZimmyGao/openjev-rlcd.svg?style=social&label=Star) |
-| **[Koa-decision: Fast and Consistent Structured Decision Making with Generative LLMs](https://arxiv.org/abs/2609.36115)** | arXiv | 2026-09-28 | 在匹配任务上比较生成式骨干的结构化决策与 Jev。 | — |
-| **[PACT: Pairwise-Anchored Calibrated Tuning for Single-Token Typed Decisions](https://arxiv.org/abs/2609.35865)** | arXiv | 2026-09-26 | 以配对关系、有序约束与扰动监督校准单词元决策。 | [GitHub](https://github.com/BennyLinntu/PACT-Pairwise-Anchored-Calibrated-Tuning-for-Single-Token-Typed-Decisions) ![Star](https://img.shields.io/github/stars/BennyLinntu/PACT-Pairwise-Anchored-Calibrated-Tuning-for-Single-Token-Typed-Decisions.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[PACT: Pairwise-Anchored Calibrated Tuning for Single-Token Typed Decisions](https://arxiv.org/abs/2609.35865)** | arXiv | 2026-09-26 | 以配对关系、有序约束与扰动监督校准单词元决策。 | [GitHub](https://github.com/BennyLinntu/PACT-Pairwise-Anchored-Calibrated-Tuning-for-Single-Token-Typed-Decisions) ![Star](https://img.shields.io/github/stars/BennyLinntu/PACT-Pairwise-Anchored-Calibrated-Tuning-for-Single-Token-Typed-Decisions.svg?style=social&label=Star) |
 | **[JevSoup: System-One Routing for Training-Free LoRA Composition](https://arxiv.org/abs/2609.30922)** | arXiv | 2026-09-25 | 在免训练 LoRA 组合前由 Jev 选择描述对应的专家。 | [GitHub](https://github.com/Leowang980/JevSoup) ![Star](https://img.shields.io/github/stars/Leowang980/JevSoup.svg?style=social&label=Star) |
 | **[NeoHorse-1: Towards Recursive Self-Improvement via Agentic Post-Training with Routing Harness](https://arxiv.org/abs/2609.08183)** | arXiv | 2026-09-08 | 分阶段 Agent 后训练，并增加只做预填充的决策分支。 | [GitHub](https://github.com/TokenRhythm/NeoHorse) ![Star](https://img.shields.io/github/stars/TokenRhythm/NeoHorse.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Koa-decision: Fast and Consistent Structured Decision Making with Generative LLMs](https://arxiv.org/abs/2609.36115)** | arXiv · [早期版本（OpenReview）](https://openreview.net/forum?id=78WdKlYSeO) | 2025-09 | 在匹配任务上比较生成式骨干的结构化决策与 Jev。 | — |
 
-#### 推理 (7)
+#### 推理 (9)
 
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
 | **[ThinkJev: One Thought, Every Budget for Calibrated Typed Decisions](https://arxiv.org/abs/2610.37732)** | arXiv | 2026-10-27 | 复用同一推理轨迹以适配不同类型化决策预算。 | — |
 | **[Truncated Reasoning Under a Budget: Evaluating System-1 Models as Decision-Makers](https://arxiv.org/abs/2610.25768)** | arXiv | 2026-10-19 | 通过离线回放评测决策模型对截断推理轨迹的利用。 | — |
-| **[LEV: Thinking Fast and Deep with Looped Decision Models](https://arxiv.org/abs/2610.20951)** | arXiv | 2026-10-14 | 带共享指针读出与自适应退出的循环决策模型。 | [GitHub](https://github.com/OpenLAIR/lev) ![Star](https://img.shields.io/github/stars/OpenLAIR/lev.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[P(Yes): 15× Improvements via Test-Time Scaling of Decision Models](https://arxiv.org/abs/2610.25474)** | arXiv | 2026-10-18 | 将决策概率用于候选评分与测试时搜索。 | [GitHub](https://github.com/tear-labs/pyes-search) ![Star](https://img.shields.io/github/stars/tear-labs/pyes-search.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[LEV: Thinking Fast and Deep with Looped Decision Models](https://arxiv.org/abs/2610.20951)** | arXiv | 2026-10-14 | LEV 只需一次前向计算即可回答简单问题。对于更难的问题，它会循环使用同一组网络层，投入更多计算，整个过程无需生成词元。 | [GitHub](https://github.com/OpenLAIR/lev) ![Star](https://img.shields.io/github/stars/OpenLAIR/lev.svg?style=social&label=Star) |
 | **[Selective Reasoning for Typed Decision Models: When to Start, Read, and Stop](https://arxiv.org/abs/2610.19644)** | arXiv | 2026-10-14 | 分别决定何时开始推理、读取概率以及停止。 | — |
 | **[JevCascade: Readout Stability and Inference-Time Compute Allocation for Prefill-Only Decision Models](https://arxiv.org/abs/2610.07716)** | arXiv | 2026-10-06 | 研究候选菜单变化下的读出稳定性与推理预算分配。 | [GitHub](https://github.com/rlisml/jev-cascade) ![Star](https://img.shields.io/github/stars/rlisml/jev-cascade.svg?style=social&label=Star) |
 | **[JET: Justification Evaluation in Transformer](https://arxiv.org/abs/2609.33874)** | arXiv | 2026-09-27 | 通过共享前缀与候选似然实现本地决策推理。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Emo-Jev: Probabilistic Reasoning for Emotion Classification with Jev](https://arxiv.org/abs/2610.08829)** | arXiv | 2026-09-27 | Emo-Jev 利用 Jev 的原子判断和多路径判断进行概率推理，以完成情绪分类。 | — |
 | **[REFLEX with Jev for Efficient Selective Control in LLM Agents](https://arxiv.org/abs/2609.26532)** | arXiv | 2026-09-22 | 结合有界动作选择与生成模型回退进行选择性 Agent 控制。 | — |
 
 ------
 
 ### 📏评测与可靠性
 
-#### 基准与通用能力 (7)
+#### 基准与通用能力 (10)
 
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Measure Before You Train: Typed Decision Models vs. a Classical Baseline vs. a Generative LLM for Routing a Personal Multilingual Inbox](https://arxiv.org/abs/2610.32955)** | arXiv | 2026-10-23 | 该研究提出一种决策模型评测方案，使用一位用户真实收件箱中的 231 封人工标注邮件，将 11 个系统与一个无需读取邮件内容的基线进行比较。在邮件类型分类任务中，已部署智能体保存的标签准确率为 28%，低于始终预测为多数类的基线（57%）。一个小型传统模型与托管的大语言模型在统计上表现相当。 | [GitHub](https://github.com/federicolucca/foyer-measure) ![Star](https://img.shields.io/github/stars/federicolucca/foyer-measure.svg?style=social&label=Star) |
 | **[System1-Arena: Which Decisions Can Be Left to System 1?](https://arxiv.org/abs/2610.21244)** | arXiv | 2026-10-15 | 提出覆盖静态、闭环与实时决策任务的评测基准。 | [GitHub](https://github.com/TianyuCodings/S1-Arena) ![Star](https://img.shields.io/github/stars/TianyuCodings/S1-Arena.svg?style=social&label=Star) |
-| **[Typed Decision Models on Tabular Data](https://arxiv.org/abs/2610.19536)** | arXiv | 2026-10-14 | 比较表格布局与问题改写对类型化决策的影响。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Typed Decision Models on Tabular Data](https://arxiv.org/abs/2610.19536)** | arXiv | 2026-10-14 | 比较表格布局与问题改写对类型化决策的影响。 | — |
 | **[Jev-ToM: Evaluating Theory of Mind in Typed Decision Models](https://arxiv.org/abs/2610.18610)** | arXiv | 2026-10-13 | 将信念、意图与情绪理解表述为有限候选决策。 | [GitHub](https://github.com/HKUST-KnowComp/Jev-ToM) ![Star](https://img.shields.io/github/stars/HKUST-KnowComp/Jev-ToM.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Does System One Transfer? Calibrated Typed-Decision Models, Label Budgets, and Translation for Indonesian Regional Languages](https://arxiv.org/abs/2610.14112)** | arXiv | 2026-10-09 | 比较印尼地区语言任务中的翻译、标注预算与迁移。 | [GitHub](https://github.com/tnromy/evaluating-system-one-models-for-indonesian-regional-languages) ![Star](https://img.shields.io/github/stars/tnromy/evaluating-system-one-models-for-indonesian-regional-languages.svg?style=social&label=Star) |
 | **[Specialized Decision Models vs. General-Purpose LLMs: Benchmarking Jev Across Knowledge, Reasoning, and Multilingual Tasks](https://arxiv.org/abs/2610.11978)** | arXiv | 2026-10-08 | 在知识、推理和多语言任务中比较 Jev 与通用 LLM。 | — |
 | **[General Decision Models: Benchmarking and Insights Beyond Jev](https://arxiv.org/abs/2610.03935)** | arXiv | 2026-10-02 | JEVal 跨领域基准、系统测试与推理到读出的自蒸馏。 | [GitHub](https://github.com/amazingljy1206/SII-Decision) ![Star](https://img.shields.io/github/stars/amazingljy1206/SII-Decision.svg?style=social&label=Star) |
 | **[Benchmarking System One decision models against trained classifiers and language models for automated decision gates](https://arxiv.org/abs/2610.00346)** | arXiv | 2026-09-29 | 在相同决策门任务中比较训练分类器、Jev 与 LLM。 | — |
-| **[Evaluating and Benchmarking the System One Model Jev](https://arxiv.org/abs/2609.37647)** | arXiv | 2026-09-29 | 系统评测 Jev 的任务准确率、概率表现与推理效率。 | [GitHub](https://github.com/AppliedMachineLearning-Lab/jev-benchmarking) ![Star](https://img.shields.io/github/stars/AppliedMachineLearning-Lab/jev-benchmarking.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Evaluating and Benchmarking the System One Model Jev](https://arxiv.org/abs/2609.37647)** | arXiv | 2026-09-29 | 系统评测 Jev 的任务准确率、概率表现与推理效率。 | [GitHub](https://github.com/AppliedMachineLearning-Lab/jev-benchmarking) ![Star](https://img.shields.io/github/stars/AppliedMachineLearning-Lab/jev-benchmarking.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Decision Models vs. LLMs as Rubric Judges: Cheaper, Faster, and Wrong in the Same Places](https://arxiv.org/abs/2609.29769)** | arXiv | 2026-09-24 | 比较决策模型与生成式语言模型按评分量规进行评判时的表现。 | — |
 
 #### 决策一致性 (2)
 
@@ -214,7 +225,7 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
-| **[Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models](https://arxiv.org/abs/2611.12521)** | arXiv | 2026-11-09 | 评估输入扰动下的概率校准、问题之间的干扰与归因解释的可信度。 | [GitHub](https://github.com/j2launay/jev-decision-models-xai) ![Star](https://img.shields.io/github/stars/j2launay/jev-decision-models-xai.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models](https://arxiv.org/abs/2611.12521)** | arXiv | 2026-11-09 | 针对七种 Jev 式决策模型以及生成式基线模型，评估置信度计算公式、事后校准、不同查询之间的干扰，以及模型对提示注入的鲁棒性。提出 S1-SHAP，在 logit 空间估计 Shapley 值并计算交互指数，同时引入预设规则的基准，检验归因结果是否忠实于模型决策，以及能否还原预设的逻辑门。 | [GitHub](https://github.com/j2launay/jev-decision-models-xai) ![Star](https://img.shields.io/github/stars/j2launay/jev-decision-models-xai.svg?style=social&label=Star) |
 | **[Typed Decision Models under Prevalence Shift and Label Budgets: Decision Training, Calibration, and Implicit Priors](https://arxiv.org/abs/2610.26325)** | arXiv | 2026-10-19 | 分析类别比例和标注预算变化时的概率校准、隐含先验与决策训练。 | [GitHub](https://github.com/AbdulRahmanIqbal/tdm-prevalence-shift) ![Star](https://img.shields.io/github/stars/AbdulRahmanIqbal/tdm-prevalence-shift.svg?style=social&label=Star) |
 | **[ProbabilityBench: Model Evaluation and Calibration with Exact Ground-Truth Uncertainty](https://arxiv.org/abs/2610.17016)** | arXiv | 2026-10-12 | 提供精确真实概率的合成决策与校准基准。 | [GitHub](https://github.com/ishida-lab/ProbabilityBench) ![Star](https://img.shields.io/github/stars/ishida-lab/ProbabilityBench.svg?style=social&label=Star) |
 
@@ -222,25 +233,22 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 
 ### 🌐应用领域
 
-#### 通用决策模型 (13)
+#### 通用决策模型 (10)
 
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
-| **[Measure Before You Train: Typed Decision Models vs. a Classical Baseline vs. a Generative LLM for Routing a Personal Multilingual Inbox](https://arxiv.org/abs/2610.32955)** | arXiv | 2026-10-23 | 在多语言邮箱中比较决策模型、传统分类器与生成模型。 | — |
 | **[How Well Do Decision Models Transfer to Vietnamese? An Empirical Study of Text Classification](https://arxiv.org/abs/2610.31422)** | arXiv | 2026-10-22 | 评测决策模型向越南语分类任务的迁移。 | — |
-| **[Does System One Transfer? Calibrated Typed-Decision Models, Label Budgets, and Translation for Indonesian Regional Languages](https://arxiv.org/abs/2610.14112)** | arXiv | 2026-10-09 | 比较印尼地区语言任务中的翻译、标注预算与迁移。 | — |
 | **[Can Decision Models Understand Stance? Evaluating Jev Against General-Purpose LLMs](https://arxiv.org/abs/2610.11901)** | arXiv | 2026-10-08 | 检验 Jev 在分类中对立场与主题线索的依赖。 | — |
 | **[Can a System-One LLM Perform Knowledge Tracing When Few or No Learners Are Logged?](https://arxiv.org/abs/2610.11135)** | arXiv | 2026-10-08 | 研究少量或无学习者记录时的决策模型知识追踪。 | — |
 | **[JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications](https://arxiv.org/abs/2610.06625)** | arXiv | 2026-10-05 | 在七项政治学复现研究中比较准确率、校准和成本。 | — |
 | **[HakemBench: A Turkish Benchmark of Typed Decisions](https://arxiv.org/abs/2610.02293)** | arXiv | 2026-10-01 | 提出覆盖候选选择、序数评分与布尔判断的土耳其语基准。 | [GitHub](https://github.com/ufakai/hakembench) ![Star](https://img.shields.io/github/stars/ufakai/hakembench.svg?style=social&label=Star) |
 | **[Decide, Don't Generate: Competitive Dimensional ABSA with Jev's Typed Decisions](https://arxiv.org/abs/2609.35293)** | arXiv | 2026-09-28 | 用 Jev 类型化判断与监督校准完成多维情感分析。 | [GitHub](https://github.com/ZhangYiqun018/jev-dimabsa) ![Star](https://img.shields.io/github/stars/ZhangYiqun018/jev-dimabsa.svg?style=social&label=Star) |
-| **[Emo-Jev: Probabilistic Reasoning for Emotion Classification with Jev](https://arxiv.org/abs/2610.08829)** | arXiv | 2026-09-27 | 通过原子判断与多路径决策进行情绪分类。 | — |
 | **[NumericJev: Jev-like LLM Numerical Decoding with Multiway Decision Trees](https://arxiv.org/abs/2609.28587)** | arXiv | 2026-09-23 | 通过多路候选树逐步细化数值答案。 | [GitHub](https://github.com/Bring-AI/JevNext) ![Star](https://img.shields.io/github/stars/Bring-AI/JevNext.svg?style=social&label=Star) |
 | **[Universal Fractal Natural Language Decision Map: Real-Time Edge Triage Across Heterogeneous Domains](https://arxiv.org/abs/2609.25498)** | arXiv | 2026-09-21 | 提出面向异构领域的非神经语义决策引擎与类型化接口。 | [GitHub](https://github.com/pCwOrM/werr) ![Star](https://img.shields.io/github/stars/pCwOrM/werr.svg?style=social&label=Star) |
-| **[Evaluating Decision Models for Text Annotation in Computational Social Science](https://arxiv.org/abs/2609.24574)** | arXiv | 2026-09-21 | 计算社会科学文本标注任务中的决策模型比较。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Evaluating Decision Models for Text Annotation in Computational Social Science](https://arxiv.org/abs/2609.24574)** | arXiv | 2026-09-21 | 计算社会科学文本标注任务中的决策模型比较。 | — |
 | **[Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences](https://arxiv.org/abs/2609.24965)** | arXiv | 2026-09-21 | 检验科学语义选择及其对后续结论的影响。 | [GitHub](https://github.com/bydeng01/scientific-decision-eval) ![Star](https://img.shields.io/github/stars/bydeng01/scientific-decision-eval.svg?style=social&label=Star) |
 
-#### 检索与数据服务 (26)
+#### 检索与数据服务 (25)
 
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
@@ -255,20 +263,19 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 | **[Multimodal Reranking Is a System One Decision](https://arxiv.org/abs/2610.28435)** | arXiv | 2026-10-20 | 将多模态重排表述为 System One 候选决策。 | [GitHub](https://github.com/Ryenhails/rerank-as-decision) ![Star](https://img.shields.io/github/stars/Ryenhails/rerank-as-decision.svg?style=social&label=Star) |
 | **[Jev-as-a-Judge for Brazilian Portuguese Information Retrieval: Relevance Assessment and Reranking](https://arxiv.org/abs/2610.23346)** | arXiv | 2026-10-16 | 面向巴西葡萄牙语检索的相关性判断与重排。 | — |
 | **[SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models](https://arxiv.org/abs/2610.22588)** | arXiv | 2026-10-15 | 结合 BM25 与 Jev 证据判断进行无嵌入多跳检索。 | [GitHub](https://github.com/Zleap-AI/SAG-Benchmark) ![Star](https://img.shields.io/github/stars/Zleap-AI/SAG-Benchmark.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews](https://arxiv.org/abs/2610.21046)** | arXiv | 2026-10-15 | PremiseCheck 将人类或 AI 撰写的审稿意见拆分为单条事实陈述，再用 Jev 对照被审论文逐条核查。 | [GitHub](https://github.com/OpenLAIR/PremiseCheck) ![Star](https://img.shields.io/github/stars/OpenLAIR/PremiseCheck.svg?style=social&label=Star) · [项目主页](https://openlair.github.io/premisecheck/) |
 | **[Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents](https://arxiv.org/abs/2610.20927)** | arXiv | 2026-10-14 | 用 Jev 清理 Agent 上下文压缩摘要中缺乏来源的条目。 | [GitHub](https://github.com/GuanghuiMin/sjc) ![Star](https://img.shields.io/github/stars/GuanghuiMin/sjc.svg?style=social&label=Star) |
-| **[JevGPT: Thinking Fast and Slow in Autonomous Research](https://arxiv.org/abs/2610.18272)** | arXiv | 2026-10-13 | 在自主研究工作流中结合决策模型判断与审慎推理。 | — |
-| **[Judges Follow the Reference: The Derivation Gap in Verifying Tool-Call Arguments](https://arxiv.org/abs/2610.18497)** | arXiv | 2026-10-13 | 研究参考信息与推导要求对工具参数核验的影响。 | [GitHub](https://github.com/SarielMa/DeRef_release) ![Star](https://img.shields.io/github/stars/SarielMa/DeRef_release.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Judges Follow the Reference: The Derivation Gap in Verifying Tool-Call Arguments](https://arxiv.org/abs/2610.18497)** | arXiv | 2026-10-13 | 大语言模型在评判工具调用参数时，往往会将输入中未直接给出的正确参数值误判为错误。为解决这一问题，该方法先推导出参考答案，再判断参数值是否正确。 | [GitHub](https://github.com/SarielMa/DeRef_release) ![Star](https://img.shields.io/github/stars/SarielMa/DeRef_release.svg?style=social&label=Star) |
 | **[Cheap, Consistent, Calibrated, but Biased? Typed Decision Models as Judges](https://arxiv.org/abs/2610.18122)** | arXiv | 2026-10-13 | 比较类型化评审的偏差、一致性、校准和成本。 | [GitHub](https://github.com/fabian-lu/TDM_as_a_Judge) ![Star](https://img.shields.io/github/stars/fabian-lu/TDM_as_a_Judge.svg?style=social&label=Star) |
 | **[Suggested Is Not Superseded: A Pre-Registered Evaluation of a System-One Model as a Memory-Retirement Gate](https://arxiv.org/abs/2610.15710)** | arXiv | 2026-10-11 | 通过预注册实验评测 Jev 对记忆更新与失效条件的判断。 | — |
-| **[When Plans Change Answers: Formalizing Cost-Accuracy Optimization for Semantic Queries](https://arxiv.org/abs/2610.08089)** | arXiv | 2026-10-06 | 形式化基于决策模型概率的语义查询成本质量优化。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[When Plans Change Answers: Formalizing Cost-Accuracy Optimization for Semantic Queries](https://arxiv.org/abs/2610.08089)** | arXiv | 2026-10-06 | 研究表明，同一条语义查询采用不同的执行计划，可能得到不同的结果。该研究以参考模型为基准设定整个查询的准确性目标，并根据每次模型决策对查询结果的贡献为其定价，从而判断哪些决策值得交给更强的模型。 | — |
 | **[CLM-as-a-Judge: Evaluating an Open Contrastive Decision Model on Public Judge Benchmarks](https://arxiv.org/abs/2610.07177)** | arXiv | 2026-10-05 | 在带参考标签的评审任务上评测对比式决策模型。 | — |
 | **[SearchJev: A Calibrated System-1 Model for Search Agents](https://arxiv.org/abs/2610.05107)** | arXiv | 2026-10-04 | 为研究 Agent 提供校准的相关性与搜索动作判断。 | [GitHub](https://github.com/EvoScientist/SearchJev) ![Star](https://img.shields.io/github/stars/EvoScientist/SearchJev.svg?style=social&label=Star) |
-| **[Prune First, Decide Fast: Scalable Semantic Query Processing with JEVDB](https://arxiv.org/abs/2610.02046)** | arXiv | 2026-10-01 | 通过语义判断前的候选剪枝组织 SQL 查询处理。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Prune First, Decide Fast: Scalable Semantic Query Processing with JEVDB](https://arxiv.org/abs/2610.02046)** | arXiv | 2026-10-01 | 通过语义判断前的候选剪枝组织 SQL 查询处理。 | — |
 | **[Jev-as-a-Judge for RAG Claim Verification: Confidence-Gated Cascading Between a Non-Generative Verifier and a Frontier LLM](https://arxiv.org/abs/2610.20634)** | arXiv | 2026-09-30 | 通过基于置信度的升级策略组合 Jev 与语言模型核验器。 | — |
 | **[When Does Selection Replace Extraction? A Pre-Registered Test of Agent Memory with a Typed Decision Model](https://arxiv.org/abs/2609.34227)** | arXiv | 2026-09-28 | 预注册比较原始轮次选择与抽取式 Agent 记忆。 | — |
 | **[Mnemon: Raw Records, Fast Judgments, Slow Thoughts](https://arxiv.org/abs/2609.36059)** | arXiv | 2026-09-28 | 结合原始记录记忆、Jev 判断与语言模型检索规划。 | — |
 | **[Decide, Don’t Generate: Grounded Information Extraction with Typed Decisions, and What It Costs in Quality](https://raw.githubusercontent.com/gabazureus/jevextract/b13a30a4741e75b7c24e65bc8f6b81afee2d2314/paper/main.pdf)** | Technical Report | 2026-09-25 | 将有来源依据的信息抽取表述为候选选择。 | [GitHub](https://github.com/gabazureus/jevextract) ![Star](https://img.shields.io/github/stars/gabazureus/jevextract.svg?style=social&label=Star) |
-| **[Decision Models vs. LLMs as Rubric Judges: Cheaper, Faster, and Wrong in the Same Places](https://arxiv.org/abs/2609.29769)** | arXiv | 2026-09-24 | 比较决策模型与生成式语言模型的序数量表评审。 | — |
 | **[JEV-as-a-Judge: Accept When Confident, Escalate When Unsure](https://arxiv.org/abs/2609.26550)** | arXiv | 2026-09-22 | 利用置信阈值在 Jev 与回退评审器之间分配判断任务。 | — |
 
 #### 推荐与个性化 (5)
@@ -290,15 +297,15 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 | **[Claim Laundering: When Agent Decision Models Trust Records Over Reality](https://arxiv.org/abs/2610.25947)** | arXiv | 2026-10-19 | 研究以误导性执行记录为通道的 Agent 决策攻击。 | — |
 | **[NIOCIS: Typed-Decision Next-Hop Routing with Node-Conditioned Option Spaces for Tool-Use Agents](https://arxiv.org/abs/2610.25985)** | arXiv | 2026-10-19 | 在节点条件化动作图上进行下一步工具路由。 | [GitHub](https://github.com/geilihan/niocis) ![Star](https://img.shields.io/github/stars/geilihan/niocis.svg?style=social&label=Star) |
 | **[What Can't Jev Decide? Probing the Limits of One-Pass Decision Models](https://arxiv.org/abs/2610.24929)** | arXiv | 2026-10-18 | 通过状态更新和干扰控制分析单次前向决策的局限。 | — |
-| **[P(Yes): 15× Improvements via Test-Time Scaling of Decision Models](https://arxiv.org/abs/2610.25474)** | arXiv | 2026-10-18 | 将决策概率用于候选评分与测试时搜索。 | [GitHub](https://github.com/tear-labs/pyes-search) ![Star](https://img.shields.io/github/stars/tear-labs/pyes-search.svg?style=social&label=Star) |
 | **[Good Judgment, Bad Advice: Decision-Model Controllers Raise Agent Cost Without Improving Success](https://arxiv.org/abs/2610.24649)** | arXiv | 2026-10-17 | 研究决策控制器对 Agent 成功率和总成本的影响。 | [GitHub](https://github.com/namanvats/decision-model-controllers) ![Star](https://img.shields.io/github/stars/namanvats/decision-model-controllers.svg?style=social&label=Star) |
 | **[Jarvis: Coordination Deserves a Brain of Its Own in Agentic Interactive Models](https://arxiv.org/abs/2610.23804)** | arXiv | 2026-10-16 | 在交互音频与视觉系统中对运行中的任务进行类型化协调。 | [GitHub](https://github.com/JensenYX/Jarvis) ![Star](https://img.shields.io/github/stars/JensenYX/Jarvis.svg?style=social&label=Star) |
 | **[Jev-LiteMAS: Separating Decisions from Generation in Multi-Agent Workflows](https://arxiv.org/abs/2610.21411)** | arXiv | 2026-10-15 | 在多 Agent 工作流中分离有限协调决策与语言生成。 | — |
-| **[JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs](https://arxiv.org/abs/2610.21412)** | arXiv | 2026-10-15 | 比较决策模型在 Agent 替换、辅助、守卫和级联中的作用。 | [GitHub](https://github.com/JevAgentHarness/JevAgentHarness) ![Star](https://img.shields.io/github/stars/JevAgentHarness/JevAgentHarness.svg?style=social&label=Star) |
-| **[The World Won't Wait: Evaluating and Teaching Agents Under a Live Clock](https://arxiv.org/abs/2610.20665)** | arXiv | 2026-10-14 | 在持续运行环境的时限约束下评测和训练 Agent。 | — |
-| **[JevCoder: When Does Decision Delegation Pay Off in Code Repair?](https://arxiv.org/abs/2610.19596)** | arXiv | 2026-10-14 | 研究代码修复工作流中的 Jev 决策委托机制。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs](https://arxiv.org/abs/2610.21412)** | arXiv | 2026-10-15 | 据作者介绍，JevAgentHarness 首次探索如何利用决策模型加快智能体执行速度并降低运行成本。该研究构建了智能体决策评测基准，并微调了用于智能体执行框架的 AgentDecision 4B。该模型在这一基准上取得了当时的最佳表现。 | [GitHub](https://github.com/JevAgentHarness/JevAgentHarness) ![Star](https://img.shields.io/github/stars/JevAgentHarness/JevAgentHarness.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[The World Won't Wait: Evaluating and Teaching Agents Under a Live Clock](https://arxiv.org/abs/2610.20665)** | arXiv | 2026-10-14 | 在持续运行环境的时限约束下评测和训练 Agent。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[JevCoder: When Does Decision Delegation Pay Off in Code Repair?](https://arxiv.org/abs/2610.19596)** | arXiv | 2026-10-14 | JevCoder 研究如何将代码修复过程中的决策委托给 Jev，并展示这种做法如何减少修复模型的词元用量。 | — |
 | **[Reading Right, Acting Wrong: Diagnosing Decision Failures of System One Models in Agent Loops](https://arxiv.org/abs/2610.18579)** | arXiv | 2026-10-13 | 配对事实识别与行动选择问题，定位 Agent 决策错误。 | — |
 | **[BLADE: Auditing Information Use for Failure Attribution in LLM Multi-Agent Systems](https://arxiv.org/abs/2610.18780)** | arXiv | 2026-10-13 | 利用 Jev 审计信息使用并定位多 Agent 轨迹中的错误。 | [GitHub](https://github.com/GXG-CS/BLADE) ![Star](https://img.shields.io/github/stars/GXG-CS/BLADE.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[JevGPT: Thinking Fast and Slow in Autonomous Research](https://arxiv.org/abs/2610.18272)** | arXiv | 2026-10-13 | 在自主研究工作流中结合决策模型判断与审慎推理。 | — |
 | **[When Faster Decisions Do Not Make Better Agents: An Empirical Study of Jev in Agent Workflows](https://arxiv.org/abs/2610.13092)** | arXiv | 2026-10-09 | 研究局部决策时延与 Agent 端到端任务表现之间的关系。 | — |
 | **[Token-Efficient Multi-Agent Collaboration via System One-Guided Computational Division of Labor](https://arxiv.org/abs/2610.08155)** | arXiv | 2026-10-06 | 在多 Agent 协作中由 System One 负责协调与证据读取。 | — |
 | **[Fast Models, Slow Evidence: A Paired and Self-Audited Evaluation of System-1 Decision Models for LLM Agent Harnesses](https://arxiv.org/abs/2610.02267)** | arXiv | 2026-10-01 | 通过配对比较与自审计评测 Agent 框架中的决策模型。 | [GitHub](https://github.com/David-DL-Space/sys1-eval) ![Star](https://img.shields.io/github/stars/David-DL-Space/sys1-eval.svg?style=social&label=Star) |
@@ -315,7 +322,7 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
-| **[Learning to Formalize: Bridging Open-Ended Workloads and Fast Decision Models](https://arxiv.org/abs/2610.36595)** | arXiv | 2026-10-27 | 学习将开放任务转换为类型化决策模型可执行的形式。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Learning to Formalize: Bridging Open-Ended Workloads and Fast Decision Models](https://arxiv.org/abs/2610.36595)** | arXiv | 2026-10-27 | 学习将开放任务转换为类型化决策模型可执行的形式。 | — |
 | **[JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies](https://arxiv.org/abs/2610.35010)** | arXiv | 2026-10-26 | 通过条件能量评分适配离散与连续 VLA 动作。 | [GitHub](https://github.com/ZJU4EmbodiedAI/JevVLA) ![Star](https://img.shields.io/github/stars/ZJU4EmbodiedAI/JevVLA.svg?style=social&label=Star) |
 | **[Seeing the Options: What Should a Visual Candidate See?](https://arxiv.org/abs/2610.33702)** | arXiv | 2026-10-24 | 研究候选项在计算决策分数时应关注哪些视觉信息。 | — |
 | **[RoboJev: An Open Vision-Language Judge for Robot Success Detection](https://arxiv.org/abs/2610.33718)** | arXiv | 2026-10-24 | 利用视觉语言判断检测机器人任务完成情况。 | [GitHub](https://github.com/josefchen/robojev) ![Star](https://img.shields.io/github/stars/josefchen/robojev.svg?style=social&label=Star) |
@@ -328,7 +335,7 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 | **[Proactive Physical AI through Continuous Observation and Timely Intervention](https://arxiv.org/abs/2610.16967)** | arXiv | 2026-10-12 | 由 StreamingJev 判断物理 Agent 是否需要及时干预。 | — |
 | **[Embodied Skill Bench: Benchmarking How Well Agents with Embodied Skills Perform on Physical Tasks](https://arxiv.org/abs/2610.16238)** | arXiv | 2026-10-12 | 将 Jev 运动方向与夹爪决策作为具身技能进行评测。 | [GitHub](https://github.com/HanZhi306/EmbodiedSkill-Bench) ![Star](https://img.shields.io/github/stars/HanZhi306/EmbodiedSkill-Bench.svg?style=social&label=Star) |
 | **[Visual Jev Rewards: Reference-Bound Verification for Multi-Subject Image Generation](https://arxiv.org/abs/2610.09328)** | arXiv | 2026-10-07 | 将有参考图约束的视觉判断转化为多主体图像生成奖励。 | — |
-| **[Decision Readouts for Text-Mediated Video Anomaly Detection: An Exploratory Evaluation of Jev and Qwen](https://arxiv.org/abs/2609.34180)** | arXiv | 2026-09-28 | 基于视频摘要和字幕比较 Jev 与其他异常判断读出。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Decision Readouts for Text-Mediated Video Anomaly Detection: An Exploratory Evaluation of Jev and Qwen](https://arxiv.org/abs/2609.34180)** | arXiv | 2026-09-28 | 该研究以视频异常检测为例，考察模型计算决策分数的方式如何影响它将哪些情况判为异常。研究固定使用从视频中提取的文本，在相同的输入证据下比较 Jev 的类型化决策与 Qwen 的多种评分方法。 | — |
 | **[NavJev: Efficient Vision-Language Navigation via Action-Centric Visual Compression and Discriminative Action-Semantic Memory](https://arxiv.org/abs/2609.34969)** | arXiv | 2026-09-28 | 结合视觉压缩和动作语义记忆支持 Jev 导航。 | — |
 | **[RoboICL: Embodied In-Context Learning with GPT-6 Astra](https://arxiv.org/abs/2609.34261)** | arXiv | 2026-09-28 | 在具身上下文学习系统中用 Jev 门控动作复用。 | [GitHub](https://github.com/Mosi-AI/RoboICL) ![Star](https://img.shields.io/github/stars/Mosi-AI/RoboICL.svg?style=social&label=Star) |
 | **[JEVQA - Video Quality from Metadata, Bitstream, and Pixel Features with a General-Purpose Decision Model](https://arxiv.org/abs/2609.24395)** | arXiv | 2026-09-21 | 从元数据、码流和像素特征判断视频质量。 | — |
@@ -369,7 +376,7 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
 | **[A Thermometer, Not an Analyst: Lawful Uses of a Text Judge in a Live Trading Lab](https://alexvidovich.com/papers/text-judge)** | Technical Report | 2026-10-09 | 讨论文本评审在实时交易实验中的用途与操作边界。 | — |
-| **[Same-Number Citation Swaps: Stress-Testing Jev as a Financial Evidence Judge](https://arxiv.org/abs/2610.08675)** | arXiv | 2026-10-06 | 通过数值相同但来源错配的引用检验金融证据判断。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Same-Number Citation Swaps: Stress-Testing Jev as a Financial Evidence Judge](https://arxiv.org/abs/2610.08675)** | arXiv | 2026-10-06 | 通过数值相同但来源错配的引用检验金融证据判断。 | — |
 
 #### 安全筛查与授权 (24)
 
@@ -379,21 +386,21 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 | **[From Detection to Decision: Calibration and Deferral for Prompt-Injection Detection](https://arxiv.org/abs/2610.20907)** | arXiv | 2026-10-14 | 结合校准和升级策略评测提示注入检测。 | — |
 | **[Diagnose Before You Refine: Multi-Dimensional Judge Feedback for Query-Efficient Jailbreak Attacks](https://arxiv.org/abs/2610.19971)** | arXiv | 2026-10-14 | 用 Jev 概率反馈指导有限查询预算下的越狱优化。 | — |
 | **[SkillScreen: High-Recall Screening of Malicious Agent Skills with Decision Models](https://arxiv.org/abs/2610.17727)** | arXiv | 2026-10-13 | 利用蕴含判断与固定复核阈值筛查恶意 Agent 技能。 | — |
-| **[Jev-Guard: Fast Routing and Auditing Agent Actions over Editable Policy Trees](https://arxiv.org/abs/2610.18326)** | arXiv | 2026-10-13 | 在可编辑策略树上进行 Agent 动作审计与路由。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Jev-Guard: Fast Routing and Auditing Agent Actions over Editable Policy Trees](https://arxiv.org/abs/2610.18326)** | arXiv | 2026-10-13 | Jev-Guard-2B 模型在智能体运行框架中审查每个请求和拟执行的工具操作。模型沿用户可编辑的策略树逐层路由，在叶节点判断安全性，使框架能在调用大模型前拦截请求，或在执行工具前拦截操作。作者报告的完整路径路由准确率为 93.20%，安全判断准确率为 91.78%，单次模型前向计算的平均延迟为 58 毫秒。 | [项目主页](https://hkust-knowcomp.github.io/jev-guardrail/) · [Huggingface](https://huggingface.co/hubin/jev-guard-v3.2-2b) |
 | **[Same Attack, Different Judge: A First Controlled Adversarial Comparison of Jev, LLM Judges, and Purpose-Built Safety Classifiers](https://arxiv.org/abs/2610.17820)** | arXiv | 2026-10-13 | 控制攻击条件，比较 Jev、生成式评审和安全分类器。 | — |
 | **[Nudge the Judge: Uncovering Program Decision Hijacking in Real-World Jev Applications](https://arxiv.org/abs/2610.18612)** | arXiv | 2026-10-13 | 研究 Jev 应用中的程序决策劫持攻击。 | [GitHub](https://github.com/xiaoxiaohg8d/JevProbe-) ![Star](https://img.shields.io/github/stars/xiaoxiaohg8d/JevProbe-.svg?style=social&label=Star) |
 | **[Poisoned into Action: Context Attacks on Typed Decision Workflows](https://arxiv.org/abs/2610.15537)** | arXiv | 2026-10-11 | 研究检索证据污染对 Agent 持久状态与类型化决策的影响。 | [GitHub](https://github.com/WuXixiong/jev-poisoning-bench) ![Star](https://img.shields.io/github/stars/WuXixiong/jev-poisoning-bench.svg?style=social&label=Star) |
 | **[One Word Opens the Gate: The Option-Channel Attack on Typed Decision Models as Agent Guardrails](https://arxiv.org/abs/2610.12292)** | arXiv | 2026-10-08 | 通过候选名称通道攻击决策模型安全守卫。 | [GitHub](https://github.com/ArminAzizi98/option-channel-attack) ![Star](https://img.shields.io/github/stars/ArminAzizi98/option-channel-attack.svg?style=social&label=Star) |
 | **[Probabilistic Sensing, Deterministic Authority: Admitting Model-Produced Observations into Sufficiency-Checked Governance Contracts](https://arxiv.org/abs/2610.10978)** | arXiv | 2026-10-07 | 将 Jev 概率观察接入确定性授权与充分性检查。 | — |
-| **[Benchmarking System One Models in Online Moderation](https://arxiv.org/abs/2610.07953)** | arXiv | 2026-10-06 | 比较在线内容审核中的准确率、时延与自动化比例。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Benchmarking System One Models in Online Moderation](https://arxiv.org/abs/2610.07953)** | arXiv | 2026-10-06 | 比较 Jev 和 Laya 用于在线内容审核时准确率与自动化程度之间的权衡。 | [GitHub](https://github.com/FedericoMz/som-moderation-benchmark) ![Star](https://img.shields.io/github/stars/FedericoMz/som-moderation-benchmark.svg?style=social&label=Star) |
 | **[Hidden Risks of Jev: An Empirical Study of Security, Privacy, and Dual Use](https://arxiv.org/abs/2610.04985)** | arXiv | 2026-10-04 | 研究应用操纵、训练供应链攻击与受限输出泄露。 | [GitHub](https://github.com/shihe98/Security_Privacy_Jev) ![Star](https://img.shields.io/github/stars/shihe98/Security_Privacy_Jev.svg?style=social&label=Star) |
-| **[SecJev: Bringing Security Expertise to System One Decision Models](https://arxiv.org/abs/2610.03073)** | arXiv | 2026-10-02 | 为 System One 决策模型注入网络安全领域能力。 | [GitHub](https://github.com/UESTC1010/SecJev) ![Star](https://img.shields.io/github/stars/UESTC1010/SecJev.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[SecJev: Bringing Security Expertise to System One Decision Models](https://arxiv.org/abs/2610.03073)** | arXiv | 2026-10-02 | 为 System One 决策模型注入网络安全领域能力。 | [GitHub](https://github.com/UESTC1010/SecJev) ![Star](https://img.shields.io/github/stars/UESTC1010/SecJev.svg?style=social&label=Star) |
 | **[To Jev or Not? Evaluating the Accuracy and Efficiency of Structured Decision Models for Hate-Speech Moderation](https://arxiv.org/abs/2610.03324)** | arXiv | 2026-10-02 | 比较结构化决策模型在仇恨言论审核中的质量与效率。 | — |
 | **[Jev-IDS: System One Models for Network Intrusion Detection](https://arxiv.org/abs/2610.01079)** | arXiv | 2026-10-01 | 在标签不足条件下评测 Jev 网络入侵检测。 | — |
 | **[A First Glance at Jev for Network Traffic Classification: Accuracy, Processing Time, and Cost](https://arxiv.org/abs/2610.00376)** | arXiv | 2026-09-30 | 利用前若干数据包特征进行 Jev 网络流量分类。 | — |
 | **[JEV as a Judge for Agent Trace Security: An Empirical Comparison with Generative LLM Judges](https://arxiv.org/abs/2609.34862)** | arXiv | 2026-09-28 | 对 Agent 执行轨迹进行回顾性安全判断。 | — |
-| **[JevVibe: Efficient Classification-Guided Secure Code Generation](https://arxiv.org/abs/2609.34963)** | arXiv | 2026-09-28 | 用 Jev 漏洞分类判断指导安全代码生成。 | — |
-| **[Evaluating System One Models for Agent Security Decisions: Reliability, Calibration, and Selective Automation](https://arxiv.org/abs/2609.33401)** | arXiv | 2026-09-27 | 分别评测安全检测、概率校准和选择性自动化。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[JevVibe: Efficient Classification-Guided Secure Code Generation](https://arxiv.org/abs/2609.34963)** | arXiv | 2026-09-28 | 用 Jev 漏洞分类判断指导安全代码生成。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Evaluating System One Models for Agent Security Decisions: Reliability, Calibration, and Selective Automation](https://arxiv.org/abs/2609.33401)** | arXiv | 2026-09-27 | 分别评测安全检测、概率校准和选择性自动化。 | [GitHub](https://github.com/yxsec/system-one-security-eval) ![Star](https://img.shields.io/github/stars/yxsec/system-one-security-eval.svg?style=social&label=Star) |
 | **[JevAdvBench: A Benchmark and Black-Box Attacks for Reinforcement Learning for Calibrated Decisions Models](https://arxiv.org/abs/2609.31142)** | arXiv | 2026-09-25 | 面向决策模型的基准与保持事实不变的黑盒攻击。 | — |
 | **[Just Ask Jev: Reinforcement Learning for Calibrated Decisions as a Zero-Shot Detector of AI Alignment Failures](https://arxiv.org/abs/2609.29429)** | arXiv | 2026-09-24 | 利用类型化决策零样本检测多种对齐失败。 | [GitHub](https://github.com/sumleo/RLCDAlignBench) ![Star](https://img.shields.io/github/stars/sumleo/RLCDAlignBench.svg?style=social&label=Star) |
 | **[Auditing System-1 Models on Biosecurity-Relevant Benchmarks: Calibration, Selective Prediction, and Permutation Instability in a Non-Generative Model](https://arxiv.org/abs/2609.30454)** | arXiv | 2026-09-24 | 在生物安全相关任务中检验选择性预测与选项排列。 | — |
@@ -404,7 +411,7 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
-| **[SatOps-Decision: Low-Latency Discriminative Decisions for Onboard Satellite Communication Operations](https://arxiv.org/abs/2610.38697)** | arXiv | 2026-10-28 | 在卫星通信操作中评测低时延判别式决策。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[SatOps-Decision: Low-Latency Discriminative Decisions for Onboard Satellite Communication Operations](https://arxiv.org/abs/2610.38697)** | arXiv | 2026-10-28 | 据作者所知，该研究首次将 Jev 式决策模型应用于卫星运行，并提出了首个专门评测这一应用的基准。 | — |
 | **[System One Models for Wireless Decision-Making:Applications and Performance Evaluation](https://arxiv.org/abs/2610.04345)** | arXiv | 2026-10-03 | 在无线控制与资源分配中评测 System One 决策模型。 | — |
 | **[Type-Safe Decision Frameworks for Agentic 5G Control: A Theory-Driven Testbed Characterization of Where They Can Be Applied](https://arxiv.org/abs/2609.33689)** | arXiv | 2026-09-27 | 在 5G 测试床中比较托管、开放与改造式决策接口。 | — |
 | **[Replacing Large Language Models with Jev Decision Models for Low-Latency Edge Service Orchestration](https://arxiv.org/abs/2609.22753)** | arXiv | 2026-09-19 | 在统一调度逻辑下研究边缘服务编排中的类型化意图解释。 | [GitHub](https://github.com/OniReimu/Edge-Computing-JEV) ![Star](https://img.shields.io/github/stars/OniReimu/Edge-Computing-JEV.svg?style=social&label=Star) |
@@ -483,3 +490,4 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
     </picture>
   </a>
 </p>
+
