@@ -12,7 +12,7 @@
 
 > [!TIP]
 >
-> [2026-12-04] 🔥🔥🔥 **Awesome Jev 中已有 36 篇论文获得作者认证！** 感谢各位作者共建 Jev 社区！我们已为这些论文加上了 ![Author Verified](assets/awesome-jev/author-verified.svg) 指示。
+> [2026-12-07] 🔥🔥🔥 **Awesome Jev 中已有 40 篇论文获得作者认证！** 感谢各位作者共建 Jev 社区！我们已为这些论文加上了 ![Author Verified](assets/awesome-jev/author-verified.svg) 指示。
 >
 > [2026-11-19] 🔥**我们的综述论文已上线，欢迎阅读！**
 >
@@ -244,7 +244,7 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 | **[HakemBench: A Turkish Benchmark of Typed Decisions](https://arxiv.org/abs/2610.02293)** | arXiv | 2026-10-01 | 提出覆盖候选选择、序数评分与布尔判断的土耳其语基准。 | [GitHub](https://github.com/ufakai/hakembench) ![Star](https://img.shields.io/github/stars/ufakai/hakembench.svg?style=social&label=Star) |
 | **[Decide, Don't Generate: Competitive Dimensional ABSA with Jev's Typed Decisions](https://arxiv.org/abs/2609.35293)** | arXiv | 2026-09-28 | 用 Jev 类型化判断与监督校准完成多维情感分析。 | [GitHub](https://github.com/ZhangYiqun018/jev-dimabsa) ![Star](https://img.shields.io/github/stars/ZhangYiqun018/jev-dimabsa.svg?style=social&label=Star) |
 | **[NumericJev: Jev-like LLM Numerical Decoding with Multiway Decision Trees](https://arxiv.org/abs/2609.28587)** | arXiv | 2026-09-23 | 通过多路候选树逐步细化数值答案。 | [GitHub](https://github.com/Bring-AI/JevNext) ![Star](https://img.shields.io/github/stars/Bring-AI/JevNext.svg?style=social&label=Star) |
-| **[Universal Fractal Natural Language Decision Map: Real-Time Edge Triage Across Heterogeneous Domains](https://arxiv.org/abs/2609.25498)** | arXiv | 2026-09-21 | 提出面向异构领域的非神经语义决策引擎与类型化接口。 | [GitHub](https://github.com/pCwOrM/werr) ![Star](https://img.shields.io/github/stars/pCwOrM/werr.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains](https://arxiv.org/abs/2609.25498)** | arXiv | 2026-09-21 | WERR Map v3.0 是一种采用固定存储（24 字节种子）的程序化 System-1 分流引擎，通过复二次边界动力学和模 9 剩余类（Z/9Z）构成的循环网格生成强类型决策（noul、choice、score），无需存储权重张量。该引擎在离线隔离环境下的 JevBench v1.4.1 测试（N=231）中达到 100% 的 TypeSafe 传输协议符合率，在五个领域的消融实验（N=326）中取得 93.1% 的宏平均准确率，CPU 延迟低于 10 毫秒，并提供公开可复现的基准测试与遥测数据。 | [GitHub](https://github.com/pCwOrM/werr) ![Star](https://img.shields.io/github/stars/pCwOrM/werr.svg?style=social&label=Star) |
 | ![Author Verified](assets/awesome-jev/author-verified.svg) **[Evaluating Decision Models for Text Annotation in Computational Social Science](https://arxiv.org/abs/2609.24574)** | arXiv | 2026-09-21 | 计算社会科学文本标注任务中的决策模型比较。 | — |
 | **[Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences](https://arxiv.org/abs/2609.24965)** | arXiv | 2026-09-21 | 检验科学语义选择及其对后续结论的影响。 | [GitHub](https://github.com/bydeng01/scientific-decision-eval) ![Star](https://img.shields.io/github/stars/bydeng01/scientific-decision-eval.svg?style=social&label=Star) |
 
@@ -253,7 +253,7 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 | 标题 | 来源 | 时间 | 简介 | 代码 |
 |:---|:---:|:---:|:---|:---|
 | **[Predicting What Answer Engines Cite: Open Decision Models, Rerankers and a Distilled 4B Student on Ten Engines under Controlled Retrieval](https://arxiv.org/abs/2610.38090)** | arXiv | 2026-10-28 | 控制检索候选后，用决策模型与重排器预测答案引擎引用。 | — |
-| **[Do We Need an LLM to Know Why Sources Conflict? Decision Models for Knowledge-Conflict Typing in RAG](https://arxiv.org/abs/2610.36915)** | arXiv | 2026-10-27 | 利用决策模型区分检索知识来源发生冲突的原因。 | [GitHub](https://github.com/Parv17k/decision-models-conflict-typing) ![Star](https://img.shields.io/github/stars/Parv17k/decision-models-conflict-typing.svg?style=social&label=Star) |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Do We Need an LLM to Know Why Sources Conflict? Decision Models for Knowledge-Conflict Typing in RAG](https://arxiv.org/abs/2610.36915)** | arXiv | 2026-10-27 | 利用决策模型区分检索知识来源发生冲突的原因。 | [GitHub](https://github.com/Parv17k/decision-models-conflict-typing) ![Star](https://img.shields.io/github/stars/Parv17k/decision-models-conflict-typing.svg?style=social&label=Star) |
 | **[Decision Models as Judges for Hallucination Detection](https://arxiv.org/abs/2610.37229)** | arXiv | 2026-10-27 | 评测决策模型在幻觉判断、置信估计与模型级联中的作用。 | — |
 | **[Retriever-Free Retrieval: Navigating Documents with Decision Models](https://arxiv.org/abs/2610.35868)** | arXiv | 2026-10-26 | 利用决策模型判断在检索过程中遍历文档分支。 | — |
 | **[Can System-1-Style Decision Models Replace Dedicated Rerankers in RAG? A Systems Evaluation](https://arxiv.org/abs/2610.34816)** | arXiv | 2026-10-26 | 从系统层面比较 System One 模型与专用 RAG 重排器。 | — |
@@ -294,7 +294,7 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 |:---|:---:|:---:|:---|:---|
 | **[OneCodeReviewBench: Typed Decisions for Code Review and Search](https://arxiv.org/abs/2610.33389)** | arXiv | 2026-10-24 | 面向多编程语言代码审查和搜索的类型化决策基准。 | — |
 | **[SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models](https://arxiv.org/abs/2610.26793)** | arXiv | 2026-10-19 | 在慢速模型推理过程中持续监测并按规则接管。 | — |
-| **[Claim Laundering: When Agent Decision Models Trust Records Over Reality](https://arxiv.org/abs/2610.25947)** | arXiv | 2026-10-19 | 研究以误导性执行记录为通道的 Agent 决策攻击。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[Claim Laundering: When Agent Decision Models Trust Records Over Reality](https://arxiv.org/abs/2610.25947)** | arXiv | 2026-10-19 | 本文识别出一种称为 *claim laundering* 的失效模式：即使环境反馈表明操作已经失败，Jev 类决策模型仍会将智能体的操作记录视为成功的证据。研究发现，模型中间层仍能检测到操作失败的证据。基于这一发现，本文提出 EviGate，利用这些证据阻止模型过早作出决策，无需额外的前向计算即可提高任务成功率。 | — |
 | **[NIOCIS: Typed-Decision Next-Hop Routing with Node-Conditioned Option Spaces for Tool-Use Agents](https://arxiv.org/abs/2610.25985)** | arXiv | 2026-10-19 | 在节点条件化动作图上进行下一步工具路由。 | [GitHub](https://github.com/geilihan/niocis) ![Star](https://img.shields.io/github/stars/geilihan/niocis.svg?style=social&label=Star) |
 | **[What Can't Jev Decide? Probing the Limits of One-Pass Decision Models](https://arxiv.org/abs/2610.24929)** | arXiv | 2026-10-18 | 通过状态更新和干扰控制分析单次前向决策的局限。 | — |
 | **[Good Judgment, Bad Advice: Decision-Model Controllers Raise Agent Cost Without Improving Success](https://arxiv.org/abs/2610.24649)** | arXiv | 2026-10-17 | 研究决策控制器对 Agent 成功率和总成本的影响。 | [GitHub](https://github.com/namanvats/decision-model-controllers) ![Star](https://img.shields.io/github/stars/namanvats/decision-model-controllers.svg?style=social&label=Star) |
@@ -438,7 +438,7 @@ Awesome Jev 收录 Jev 及相关决策模型的论文、模型资源和 API。�
 | **[Jevolution: A Framework for Studying Communication and Collective Dynamics in AI Agents](https://arxiv.org/abs/2610.14449)** | arXiv | 2026-10-10 | 利用 Jev 控制 Agent 通信与集体动力学实验。 | [GitHub](https://github.com/utkarshg20-org/jevolution) ![Star](https://img.shields.io/github/stars/utkarshg20-org/jevolution.svg?style=social&label=Star) |
 | **[Probable but Not Valid: A Psychometric Audit of Decision Models as Synthetic Survey Respondents](https://arxiv.org/abs/2610.14912)** | arXiv | 2026-10-10 | 审计决策模型作为合成调查受访者的心理测量有效性。 | — |
 | **[Estimating Uncoded Crash Factors with Tabular Foundation and System One Models: Kumo Tabular and Jev](https://arxiv.org/abs/2610.10321)** | arXiv | 2026-10-07 | 结合表格模型、Jev 叙述判断与人工再校准估计事故因素。 | [GitHub](https://github.com/pozapas/kumo-jev-crash-records) ![Star](https://img.shields.io/github/stars/pozapas/kumo-jev-crash-records.svg?style=social&label=Star) |
-| **[KITE: Scaling Jev Population Experiments with Sparse Flagship Calibration](https://arxiv.org/abs/2609.27535)** | arXiv | 2026-09-23 | 缓存 Jev 行为决策以扩展群体模拟。 | — |
+| ![Author Verified](assets/awesome-jev/author-verified.svg) **[KITE: Scaling Jev Population Experiments with Sparse Flagship Calibration](https://arxiv.org/abs/2609.27535)** | arXiv | 2026-09-23 | 缓存 Jev 行为决策以扩展群体模拟。 | — |
 | **[Calibrated Decisions at Scale: Converting Police Crash Narratives into Probabilistic Crash Variables with a System One Model (Jev)](https://arxiv.org/abs/2609.24052)** | arXiv | 2026-09-21 | 将事故叙述转换为布尔、类别与序数三类决策问题。 | — |
 | **[Counting the Uncounted: Population-Level Surveillance of Documented Pregnancy and Fetal Harm in Police Crash Narratives with a System One Model (Jev)](https://arxiv.org/abs/2610.00213)** | arXiv | 2026-09-21 | 用类型化 Jev 问题抽取事故叙述中的妊娠与胎儿伤害证据。 | [GitHub](https://github.com/pozapas/pregnancy-crash-narratives) ![Star](https://img.shields.io/github/stars/pozapas/pregnancy-crash-narratives.svg?style=social&label=Star) |
 
